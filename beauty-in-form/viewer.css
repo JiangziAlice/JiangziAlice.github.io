@@ -1,0 +1,12 @@
+html{scroll-behavior:smooth}body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+canvas,img,video,.copy,.strip,#stage,#stack,.cinema,.folio{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+img,video,canvas{display:block}
+[hidden]{display:none!important}
+.loading:after{position:absolute;content:"";width:36px;height:36px;left:calc(50% - 18px);top:calc(50% - 18px);border:1px solid #ffffff4d;border-top-color:#fafffc;border-radius:100%;animation:turn 1s linear infinite;z-index:3;pointer-events:none}
+.mediaAgain{background:#0d1715;color:#fff9f0;position:absolute;top:46%;left:50%;transform:translateX(-50%);padding:15px 24px;width:max-content;max-width:94%;border:1px solid #cec1ac;letter-spacing:.1em;z-index:5;pointer-events:auto;font:15px "PingFang SC",sans-serif}
+.mediaAgain:before{content:"↻　"}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.loading:after{animation:none}}
+@media print{body>*{display:none!important}body:before{content:"Beauty in Form   /   © JiangziAlice";display:block;color:black;font:24pt Baskerville,serif}}
+
+@media print{body{margin:2cm!important;height:auto!important;background:white!important;color:#10271e!important}body>*{display:none!important}body:before{content:"Beauty in Form  ·  © JiangziAlice";font:22pt Georgia,serif;display:block}body:after{content:"仅供线上评阅，未经许可请勿转载。";display:block;margin-top:1em;font-size:11pt}}

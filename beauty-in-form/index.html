@@ -1,0 +1,186 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beauty in Form · 美妆产品视觉作品集</title><meta name="description" content="五组产品设计与动态影像。SAL RÊVE 海盐香氛、MORA 缎光唇膏、NAMI 水感精华、PETAL 柔雾腮红与 ORVEL 面霜。"><meta name="author" content="JiangziAlice">
+<meta name="theme-color" content="#081711"><meta name="robots" content="noindex, noimageindex, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Beauty in Form · 美妆产品视觉作品集"><meta property="og:description" content="五组产品设计与动态影像。SAL RÊVE 海盐香氛、MORA 缎光唇膏、NAMI 水感精华、PETAL 柔雾腮红与 ORVEL 面霜。">
+<meta property="og:type" content="website"><meta property="og:image" content="https://jiangzialice.github.io/beauty-in-form/folio/sal-card.webp">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self' blob:; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="folio/sal-card.webp"><link rel="stylesheet" href="viewer.css"><script src="viewer.js"></script><style>
+*{box-sizing:border-box}
+:root{--side:3.45vw;--serif:"Baskerville","Times New Roman",serif;--han:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--ink:#fff6e7;--bg:#081711}
+body{margin:0;color:var(--ink);background:var(--bg);font-family:var(--han);transition:color .35s,background .4s;-webkit-font-smoothing:antialiased}
+body[data-key=mora]{--bg:#200208;--ink:#fff4e7}
+body[data-key=nami]{--bg:#e1effd;--ink:#14355b}
+body[data-key=petal]{--bg:#ffe2db;--ink:#471d23}
+body[data-key=orvel]{--bg:#160a03;--ink:#fff0d3}
+button,a{color:inherit;background:transparent;cursor:pointer;text-decoration:none;font:inherit;padding:0;border:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+.shell{height:100vh;height:100dvh;position:relative;isolation:isolate;overflow:hidden;min-height:420px}
+.back{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.back picture{position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end}
+.back canvas{position:absolute;right:0;width:100%;height:auto;top:49%;transform:translateY(-50%);mask-image:linear-gradient(transparent,#000 13%,#000 83%,transparent);max-width:198vh}
+body[data-key=sal] .back canvas{width:89%;top:47.8%;right:-.3%;mask-image:linear-gradient(transparent 1%,#000 10%,#000 82%,transparent 98%),linear-gradient(90deg,transparent,#000 14%);mask-composite:intersect}
+.back:after{content:"";position:absolute;inset:0;background:linear-gradient(var(--bg) 0%,transparent 17%,transparent 68%,var(--bg) 98%)}
+.site{display:flex;align-items:center;justify-content:space-between;margin:0 2.3vw;padding:env(safe-area-inset-top) 1.2vw 0;min-height:clamp(68px,8vh,106px);border-bottom:1px solid color-mix(in srgb,currentColor 53%,transparent)}
+.logo{font:400 clamp(28px,2.92vw,50px)/1 var(--serif);letter-spacing:-.045em}
+nav,.act,.play,.forward,.strip,.bottom{display:flex;align-items:center}
+nav{gap:3.2vw;font:400 clamp(15px,1.3vw,20px) var(--han);letter-spacing:.12em}
+nav a{position:relative;padding:12px 0}
+nav a:after,.explore:after{content:"";position:absolute;bottom:4px;left:0;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:0;transition:transform .3s}
+nav a:hover:after,.explore:after{transform:scaleX(1)}
+.play{gap:.8em;letter-spacing:.12em;white-space:nowrap;min-height:44px}
+.round{border:1px solid currentColor;display:grid;place-items:center;border-radius:100%;width:1.85em;aspect-ratio:1;transition:transform .25s}
+.round:before{content:"";border:solid transparent;border-width:.32em 0 .32em .5em;border-left-color:currentColor;margin-left:.18em}
+.play:hover .round{transform:scale(1.12)}
+.mix{font-size:clamp(14px,1.14vw,18px);margin-left:1vw}
+.copy{position:absolute;left:4.35vw;top:39.9%;transform:translateY(-50%)}
+h1{font:400 8.08vw/.98 "Didot","Bodoni 72",var(--serif);margin:0 0 0 -.032em;letter-spacing:-.025em;white-space:nowrap}
+body[data-key=sal] h1{font-size:7.5vw}
+p{font-size:clamp(15px,1.48vw,24px);letter-spacing:.32em;margin:1.1vw 0 0;white-space:pre}
+.act{margin-top:3vw;gap:4.3vw;font-size:clamp(15px,1.39vw,21px)}
+.explore{position:relative;letter-spacing:.2em;line-height:44px;display:inline-block}
+.explore:after{bottom:0}
+.explore:hover:after{transform:scaleX(.65)}
+.bottom{position:absolute;left:var(--side);right:var(--side);bottom:max(env(safe-area-inset-bottom),3.05vh);justify-content:space-between}
+.strip{gap:.55vw;align-items:flex-start}
+.item{display:grid;justify-items:center;gap:.52vw;font-family:var(--serif);letter-spacing:.105em;font-size:clamp(12px,1vw,16px)}
+.item img{width:clamp(94px,11.3vw,19vh);aspect-ratio:1.65;object-fit:cover;transition:filter .32s;display:block}
+.item span{white-space:nowrap;line-height:1.3}
+.item[aria-pressed=true] img{outline:2px solid currentColor;outline-offset:-2px}
+.item:hover img{filter:brightness(1.12)}
+.item:first-child img{object-position:center 55%}
+.forward{gap:1.5vw;padding-bottom:1.15vw}
+.forward button,.exit{border:1px solid;border-radius:50%;width:clamp(38px,2.95vw,54px);aspect-ratio:1;display:grid;place-items:center;transition:background .3s}
+.forward button:hover,.exit:hover{background:#aaaaaa33}
+svg{fill:none;stroke:currentColor;stroke-width:1.1;width:52%;height:52%}
+dialog{background:#070907;padding:0;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;color:white;border:none}
+dialog::backdrop{background:black}
+video{display:block;width:100%;height:100%;object-fit:contain}
+.exit{position:absolute;top:max(20px,env(safe-area-inset-top));right:22px;background:#0006;width:44px}
+#error{position:absolute;left:0;right:0;top:62%;text-align:center;text-decoration:underline}
+@media(min-aspect-ratio:19/10){.back canvas,body[data-key=sal] .back canvas{width:78vw;right:4vw;max-width:153vh;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 92%,transparent),linear-gradient(transparent,#000 10%,#000 84%,transparent);mask-composite:intersect}.copy{top:43%}h1,body[data-key=sal] h1{font-size:min(7vw,16vh)}}
+@media(max-aspect-ratio:4/3) and (min-aspect-ratio:1/1){.copy{top:40%}.back canvas{top:48%}.item img{width:13vw}.item{gap:.8vw}}
+@media(max-aspect-ratio:1/1),(max-width:660px) and (min-height:540px){
+ .shell{min-height:575px}.site{margin:0 4.8vw;padding:calc(env(safe-area-inset-top) + 10px) 0 8px;display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto;gap:5px 0;min-height:84px}
+ nav{display:contents;font-size:15px}.logo{grid-area:1/1/2/2;font-size:clamp(26px,6.9vw,42px)}
+ .mix{grid-area:1/2/2/3;font-size:14px}
+ .links{display:flex;grid-area:2/1/3/3;align-items:center;justify-content:space-between;padding:0 1px}
+ .links a{padding:5px 0}
+ .back{inset:96px 0 24% 0}
+ .back canvas,body[data-key=sal] .back canvas{width:100%;height:100%;top:0;right:0;transform:none;object-fit:cover;object-position:center 46%;mask-image:linear-gradient(transparent 0%,#000 9%,#000 66%,transparent 100%)}
+ .back:after{background:linear-gradient(transparent 56%,var(--bg) 100%)}
+ .copy{position:absolute;top:auto;left:0;right:0;bottom:16%;transform:none;text-align:center}
+ .copy h1,body[data-key=sal] h1{font-size:clamp(50px,min(14.2vw,7.65vh),92px);text-shadow:0 2px 24px var(--bg);letter-spacing:-.012em}
+ p{font-size:clamp(14px,1.8vh,21px);margin-top:1.33vh;letter-spacing:.27em}
+ .act{justify-content:center;gap:10vw;margin-top:1.55vh;font-size:15px}
+ .explore{line-height:36px}.play{min-height:39px}
+ .bottom{left:4vw;right:4vw;display:block;bottom:max(2.3vh,env(safe-area-inset-bottom))}
+ .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.25vw}
+ .item{font-size:clamp(10px,2.65vw,14px);gap:.7vh;letter-spacing:.035em}
+ .item img{width:100%;aspect-ratio:1.27;height:auto;max-height:9vh}
+ .forward{position:absolute;left:0;right:0;bottom:16vh;justify-content:space-between;pointer-events:none;padding:0}.forward button{width:34px;pointer-events:auto}
+}
+@media(min-aspect-ratio:1/1) and (min-width:661px),(min-aspect-ratio:1/1) and (max-height:539px){.links{display:contents}}
+@media(max-height:540px) and (orientation:landscape){.site{min-height:50px}.logo{font-size:23px}.shell{min-height:320px}.item img{width:11vw}.item{font-size:10px}.copy{top:44%}.act{margin-top:1vw;font-size:13px}.explore{line-height:30px}nav,.mix{font-size:13px}p{font-size:13px}.forward button{width:32px}h1,body[data-key=sal] h1{font-size:7vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.back canvas{display:block;transition:opacity .3s}
+.below{font-size:clamp(13px,1vw,17px);letter-spacing:.19em;display:flex;align-items:center;gap:1vw;opacity:.9;margin-left:auto;margin-right:5vw;margin-bottom:1.25vw;white-space:nowrap}
+.below svg{width:18px;height:25px;transition:transform .3s}.below:hover svg{transform:translateY(4px)}
+#film{background:#0a1712;color:#f1eadb;padding:4.4vw 5.1vw 0;scroll-margin-top:0}
+.filmLabel,.filmTop,.filmNote,.cinema footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.filmLabel{border-top:1px solid #f3e4ca44;padding-top:1.75vw;font:12px/1.5 "Helvetica Neue",Arial,sans-serif;letter-spacing:.25em;color:#dac9a9}
+.filmTop{margin:2.3vw 0 2.6vw;justify-content:flex-start;gap:2.25vw;align-items:baseline}
+.filmTop h2{font:400 clamp(34px,3.7vw,72px)/1.32 var(--han);letter-spacing:.16em;margin:0}
+.filmTop p{font:italic clamp(24px,2.6vw,54px)/1.24 var(--serif);letter-spacing:-.022em;color:#dbc8a6;margin:0}
+.projection{background:#030807;margin:auto;max-width:100%;width:min(100%,155vh);position:relative;aspect-ratio:16/9;isolation:isolate}
+.projection video,.coverFilm,.coverFilm canvas{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.coverFilm{color:#fff6e7;z-index:2}
+.projection:not(.viewing) video{visibility:hidden}
+.projection.viewing .coverFilm{display:none}
+.playFace{position:absolute;left:8.9%;top:60.5%;display:flex;align-items:center;gap:1.4em;font-size:clamp(15px,1.16vw,24px);letter-spacing:.24em}
+.playFace .round{width:3.25em;border-color:#f4e4cdb0;backdrop-filter:blur(4px);transition:background .28s,transform .28s}
+.coverFilm:hover .round,.coverFilm:focus-visible .round{transform:scale(1.06);background:#fff2}
+.filmNote{padding:2.6vw .1vw 5.9vw}
+.filmNote p{white-space:normal;font-size:clamp(15px,1.18vw,21px);line-height:2.04;letter-spacing:.071em;max-width:38em;margin:0;color:#e3dbca}
+.filmNote a{white-space:nowrap}
+.cinema footer{border-top:1px solid #fff4df3b;padding:2vw 0 max(2.45vw,env(safe-area-inset-bottom));font:12px/1.7 -apple-system,"PingFang SC",sans-serif;color:#d1c7b9;letter-spacing:.092em}
+.cinema footer a{color:#fffff3}
+.exit svg{width:20px;height:20px}.bottom{z-index:1}
+@media(min-aspect-ratio:1/1) and (min-width:661px){
+ body[data-key=sal] .back canvas{right:-1.3%;width:89.5%;top:47.8%}
+ body[data-key=sal] .copy h1{font-size:7.15vw}
+}
+@media(min-aspect-ratio:19/10){body[data-key=sal] .back canvas{right:2.74vw;max-width:151vh}}
+@media(max-width:1010px){.below span{display:none}.filmLabel{font-size:11px}.cinema footer{letter-spacing:.02em}.filmNote{gap:6vw}.filmNote a{font-size:15px}}
+@media(max-aspect-ratio:1/1),(max-width:660px) and (min-height:540px){
+ .below{display:none}.bottom{bottom:max(2.8vh,env(safe-area-inset-bottom))}
+ .back{inset:92px 0 26.4%}.back canvas{object-position:50% 34%}
+ body[data-key=sal] .back{inset:92px 0 33%}
+ body[data-key=sal] .back canvas{mask-image:linear-gradient(transparent 0%,#000 10%,#000 80%,transparent 99%);object-fit:contain;object-position:50% 50%}
+ body[data-key=sal] .back:after{background:linear-gradient(transparent 84%,var(--bg) 100%)}
+ .shell .copy{bottom:16.65%}
+ .copy h1,body[data-key=sal] .copy h1{font-size:clamp(43px,min(13.9vw,7.5vh),91px)}
+ .forward button{width:34px;background:color-mix(in srgb,var(--bg) 47%,transparent)}
+ .forward{bottom:16.85vh}
+ .item{min-width:0}
+ .filmLabel{font-size:10px;padding-top:20px;letter-spacing:.125em}
+ #film{padding:7.65vw 5vw 0}.filmTop{margin:28px 0 22px;align-items:baseline;gap:2.9vw}
+ .filmTop h2{font-size:clamp(25px,7.6vw,46px);letter-spacing:.1em}
+ .filmTop p{font-size:clamp(17px,4.95vw,40px)}
+ .projection{width:100vw;max-width:none;margin-left:-5vw}
+ .playFace{left:8.9%;gap:9px;letter-spacing:.12em;font-size:12px;top:59%}.playFace .round{width:2.5em}
+ .filmNote{display:block;padding:23px 0 45px}.filmNote p{font-size:15px;line-height:1.95}
+ .filmNote a{margin-top:16px;font-size:14px}.cinema footer{font-size:11px;display:grid;grid-template-columns:1fr auto;gap:2px;padding:22px 0 calc(27px + env(safe-area-inset-bottom))}
+ .cinema footer span{grid-column:1}.cinema footer a{grid-row:1/3;grid-column:2}
+}
+@media(max-aspect-ratio:3/5){body[data-key=sal] .back canvas{width:112%;right:-6%}}
+@media(max-width:355px){nav.links,.links a,.mix{font-size:13px}.forward button{width:29px}.forward{bottom:18.3vh}}
+@media(max-height:470px) and (orientation:landscape){.below{display:none}.copy h1{font-size:6.8vw}.site{min-height:49px}.item img{width:10.5vw}.mix{min-height:32px}}
+
+@media(max-aspect-ratio:1/1),(max-width:660px) and (min-height:540px){
+ body[data-key=sal] .back canvas{height:auto;top:50%;transform:translateY(-50%);max-height:100%;mask-image:linear-gradient(transparent 0%,#000 12%,#000 76%,transparent 100%);right:auto;left:50%;translate:-50% 0}
+ body[data-key=sal] .back picture{overflow:hidden}
+ body[data-key=sal] .back{pointer-events:none}
+ .strip span{letter-spacing:0}
+}
+@media(max-aspect-ratio:1/1) and (min-width:660px){body[data-key=sal] .back canvas{max-height:none;width:100%;max-width:min(100%,84vh)}body[data-key=sal] .back{inset:102px 0 32%}}
+</style></head><body data-key="sal"><main id="top"><div class="shell">
+ <div class="back"><picture><canvas id="campaign" width="1536" height="864" role="img" aria-label="SAL RÊVE 海盐沐浴四件套"></canvas></picture></div>
+ <header class="site">
+  <a class="logo" href="index.html" lang="en">Beauty in Form</a>
+  <nav aria-label="主要栏目"><div class="links"><a href="collection/index.html?page=2">作品目录</a><a href="#film">品牌短片</a><a href="collection/index.html?page=15">盐之夜</a></div>
+   <button class="play mix"><span class="round"></span>播放混剪</button></nav>
+ </header>
+ <section class="copy" id="landing" aria-live="polite">
+  <h1>SAL RÊVE</h1>
+  <p>盐之夜   /   香氛沐浴系列</p>
+  <div class="act"><a class="explore" href="collection/index.html?page=15">探索系列</a><button class="play spot"><span class="round"></span>观看影片</button></div>
+ </section>
+ <div class="bottom">
+  <div class="strip" role="group" aria-label="选择品牌">
+   <button class="item" aria-pressed="true"><img src="folio/sal-card.webp" alt=""><span>SAL RÊVE</span></button>
+   <button class="item" aria-pressed="false"><img src="folio/mora-card.webp" alt=""><span>MORA</span></button>
+   <button class="item" aria-pressed="false"><img src="folio/nami-card.webp" alt=""><span>NAMI</span></button>
+   <button class="item" aria-pressed="false"><img src="folio/petal-card.webp" alt=""><span>PETAL</span></button>
+   <button class="item" aria-pressed="false"><img src="folio/orvel-card.webp" alt=""><span>ORVEL</span></button>
+  </div>
+  <a href="#film" class="below" aria-label="向下观看 SAL RÊVE 短片"><span>包装与影像</span><svg viewBox="0 0 28 36"><path d="M14 1v31M4 23l10 10 10-10"/></svg></a><div class="forward">
+   <button aria-label="上一系列"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+   <button aria-label="下一系列"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+ </div>
+</div>
+<section class="cinema" id="film" aria-labelledby="film-name">
+ <div class="filmLabel"><span>SAL RÊVE　/　BRAND FILM</span><span>00:30　 ·　 16 : 9</span></div>
+ <div class="filmTop"><h2 id="film-name">盐的形状</h2><p lang="fr">La forme du sel</p></div>
+ <div class="projection">
+  <video id="inline" aria-label="SAL RÊVE · 盐的形状，30 秒品牌短片" controls controlslist="nodownload noremoteplayback" disableremoteplayback disablepictureinpicture playsinline webkit-playsinline preload="none"></video>
+  <button type="button" class="coverFilm" aria-label="播放 SAL RÊVE 盐的形状，30 秒"><canvas width="1280" height="720" aria-hidden="true" id="poster"></canvas><span class="playFace"><span class="round"></span><span>播放短片</span></span></button>
+ </div>
+ <div class="filmNote"><p>一颗金星印上墨绿纸面，折痕收拢，纸盒成形。镜头从海盐磨砂膏的瓶标掠过，沿着金色波纹，走进香氛与礼赠系列。</p><a href="collection/index.html?page=15" class="explore">翻阅设计篇章　↗</a></div>
+ <footer><span>© JiangziAlice　 /　 Beauty in Form</span><span>概念设计　·　仅供作品评阅，请勿转载</span><a href="#top">回到顶部　↑</a></footer>
+</section></main>
+<dialog id="screen" aria-label="影片放映"><video id="feature" aria-label="作品影片" controls controlslist="nodownload noremoteplayback" disableremoteplayback disablepictureinpicture playsinline webkit-playsinline preload="none"></video><button class="exit" id="close" aria-label="关闭影片" autofocus><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"><path d="m5 5 14 14M19 5 5 19"/></svg></button></dialog>
+<noscript>请开启 JavaScript 浏览作品集及短片。</noscript><script src="home.js"></script></body></html>
